@@ -17,18 +17,49 @@ The following table describes the characteristic "_Bonds Profile_" for this part
 ```
 BOND / VIBRATION     | FREQ (Hz)  | NOTE     | INTENSITY
 ------------------------------------------------------------
-Amida_I (C=O)        | 330.0      | Mi 4     | 1.000 ████████████████████
-Amida_II (N-H)       | 311.1      | Re# 4    | 1.000 ████████████████████
-C-H Aliphatic        | 587.3      | Re 5     | 0.782 ███████████████
-O-H/N-H (Polar)      | 659.2      | Mi 5     | 0.255 █████
-Disulfide bond       | 123.4      | Si 2     | 0.027 
+Amida_I (C=O)        | 330.0      | E 4     | 1.000 ████████████████████
+Amida_II (N-H)       | 311.1      | D# 4    | 1.000 ████████████████████
+C-H Aliphatic        | 587.3      | D 5     | 0.782 ███████████████
+O-H/N-H (Polar)      | 659.2      | E 5     | 0.255 █████
+Disulfide bond       | 123.4      | B 2     | 0.027 
 ============================================================
 
 ```
+### The Frequency
+The key to listen to a protein is to obtain the correct frequency for each bond. This process consists on three steps:
+
+1. Experimental Data: Obtain the "Wavenumber" ($cm^{-1}$) from infrared spectroscopy.
+2. Conversion to Actual Frequency: Use the speed of light to convert to Hertz ($Hz$).
+3. Transposition ("Octave Shifting"): Divide by powers of 2 until reaching the audible range, maintaining the physical ratio.
+
+For instance according to [Krimm & Bandekar, 1986](https://pubmed.ncbi.nlm.nih.gov/3541539/), the Amida I vibrates  typically at $1650 \text{ cm}^{-1}$
+So we convert this to Terahertz using the following formula: 
+
+ $f = \nu \cdot c$, where $\nu$ is the wavenumber and $c$ is the speed of light in cm/s ($2.9979 \times 10^{10}$).
+
+$$1650 \text{ cm}^{-1} \times 2.9979 \times 10^{10} \text{ cm/s} \approx 49,465,000,000,000 \text{ Hz} \quad (\approx 49.5 \text{ THz})$$
+
+Then we have to shift down this 37.1 octaves to make this audible, we divide it by $2^n$. 
+I chose a factor of $n \approx 37.19$ to "land" the fundamental frequency on a comfortable musical note (E4, near 330 Hz).
+
+$$49.5 \text{ THz} \div 2^{37.19} \approx \mathbf{330.0 \text{ Hz}}$$
+
+### The Intensity
+
 The last column (INTENSITY) depicts how many specific bonds  are found in this protein.
-As expected Amida I and II reach 100% since all aa bond in this way. Son this is gonna be "constant" for any protein.
+
+* **Amida I and II**: As expected Amida I and II reach 100% since all aa bond in this way. Son this is gonna be "constant" for any protein. This becomes
+the "base" sound and constitutes the body and somehow the "fundamental" chord's note.
 Things are slightly different for other bond types and somehow these would configure the "distinctive" sound for each protein.
 
+* **C-H Aliphatic**: tell us how hydrophobic the protein is. The number in the intensity column indicates how dense the protein is and give us mid range vibrations (around 500Hz, when down scaled).
+
+* **O-H/N-H Polar**:tell us how hydrophilic the protein is. These bonds tend to be in a higher range of vibration and therefore in this case as the proportion is only the 25% the sound will be darker.
+
+* **Disulfide bond**: disulfide bridges act as 'staples' to maintain the 3D structure. They only occur between Cysteines. As we see in the table these are rare in the sequence (2.7%) and the frequency is low (123 Hz) so this constitutes the "subwoofer" part of the sequence sound.
+
+
+## But this sounds boring!
 Nevertheless in average at the primary sequence level most bond types are pretty much the same for any protein.
 For instance this is the "Bonds profile" for the Human Amyloid-beta precursor:
 
