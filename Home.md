@@ -33,12 +33,12 @@ Nevertheless in average at the primary sequence level most bond types are pretty
 For instance this is the "Bonds profile" for the Human Amyloid-beta precursor:
 
 ```
-ENLACE / VIBRACIÓN   | FREC (Hz)  | NOTA     | INTENSIDAD
+BOND / VIBRATION     | FREQ (Hz)  | NOTE     | INTENSITY
 ------------------------------------------------------------
 Amida_I (C=O)        | 330.0      | Mi 4     | 1.000 ████████████████████
 Amida_II (N-H)       | 311.1      | Re# 4    | 1.000 ████████████████████
-C-H Alifático        | 587.3      | Re 5     | 0.657 █████████████
+C-H Aliphatic        | 587.3      | Re 5     | 0.657 █████████████
 O-H/N-H (Polar)      | 659.2      | Mi 5     | 0.247 ████
-Puente Disulfuro     | 123.4      | Si 2     | 0.012 
+Disulfide bond       | 123.4      | Si 2     | 0.012 
 ============================================================  
 ```
