@@ -44,6 +44,10 @@ I chose a factor of $n \approx 37.19$ to "land" the fundamental frequency on a c
 
 $$49.5 \text{ THz} \div 2^{37.19} \approx \mathbf{330.0 \text{ Hz}}$$
 
+**But why down scaling exactly 37.1 octaves?**
+
+
+
 ### The Intensity
 
 The last column (INTENSITY) depicts how many specific bonds  are found in this protein.
