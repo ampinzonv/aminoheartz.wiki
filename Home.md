@@ -41,18 +41,37 @@ $$1650 \text{ cm}^{-1} \times 2.9979 \times 10^{10} \text{ cm/s} \approx 49,465,
 
 So far we have this beautiful idea that _Amida I_ vibrates at a amazing $$\approx 49.5 \text{ THz}$$, nevertheless we know that humans are incapable to hear anything beyond 20KHz, therefore it is necessary to  "transport" that frequency to something we humans
 can hear. It is necessary to shift down that frequency a $$X$$ number of octaves until we reach the human hearing landscape.
-In Aminoheartz we shifted down the _Amida I_ bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bounds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
-The key question here was **_How many times do I have to divide 49.5 THz in halfs so I reach 330 Hertz_**?
 
-Then we have to **shift down this 37.1 octaves** to make this audible, we divide it by $2^n$. 
-I chose a factor of $n \approx 37.19$ to "land" the fundamental frequency on a comfortable musical note (E4, near 330 Hz).
+In Aminoheartz we shifted down the _Amida I_ bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bounds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
+The key question here was **_How many times do I have to divide 49.5 THz in half so I reach 330 Hertz_**?
+
+### Finding nemo
+Since a musical octave corresponds to a ratio 2:1 we use the base-2 logarithm formula:
+
+$$n = \log_2 \left( \frac{Original\_Frequency}{Target\_Frequency} \right)$$
+
+Which in our case is:
+
+$$n = \log_2 \left( \frac{49,465,350,000,000}{330} \right)$$
+
+$$n = \log_2 (149,895,000,000)$$
+
+$$n \approx \mathbf{37.12}$$
+
+So we have to **shift down the _Amida I_ bond frequency 37.12 octaves** to make it audible (dividing it by $2^n)$.
+Nevertheless such division does not land exactly in 330Hz, so we chose a factor of $n \approx 37.19$ to "land" the fundamental frequency on the comfortable E4, near 330 Hz:
 
 $$49.5 \text{ THz} \div 2^{37.19} \approx \mathbf{330.0 \text{ Hz}}$$
 
+Following this same idea we ended up with the following table:
 
-
-
-
+| Chemical Bond | Physical Origin (Vibration) | Typical IR Frequency | Real Frequency (THz) | Audible Frequency | Musical Note |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Amide I** | $C=O$ Stretching | $1650 \text{ cm}^{-1}$ | $49.46 \text{ THz}$ | $330.0 \text{ Hz}$ | E4 |
+| **Amide II** | $N-H$ Bending | $1555 \text{ cm}^{-1}$ | $46.62 \text{ THz}$ | $311.1 \text{ Hz}$ | D#4 |
+| **Aliphatic** | $C-H$ Stretching | $2935 \text{ cm}^{-1}$ | $88.00 \text{ THz}$ | $587.3 \text{ Hz}$ | D5 |
+| **Polar** | $N-H / O-H$ Stretching | $3295 \text{ cm}^{-1}$ | $98.80 \text{ THz}$ | $659.2 \text{ Hz}$ | E5 |
+| **Disulfide Bond**| $S-S$ Stretching | $510 \text{ cm}^{-1}$ | $15.29 \text{ THz}$ | $123.4 \text{ Hz}$ | B2 |
 ### The Intensity
 
 The last column (INTENSITY) depicts how many specific bonds  are found in this protein.
