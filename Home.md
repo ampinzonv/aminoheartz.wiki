@@ -24,7 +24,11 @@ This process consisted on three steps:
 2. Conversion to Actual Frequency: Use the speed of light to convert to Hertz ($Hz$).
 3. Transposition ("Octave Shifting"): Divide by powers of 2 until reaching the audible range, maintaining the physical ratio.
 
-For instance according to [Krimm & Bandekar, 1986](https://pubmed.ncbi.nlm.nih.gov/3541539/), the Amida I vibrates  typically at $1650 \text{ cm}^{-1}$
+### STEP 1: Obtain the "Wavenumber"
+This information was captured from literature, mainly from [Barth, A. (2006)](https://pubmed.ncbi.nlm.nih.gov/17692815/) and [Krimm & Bandekar, 1986](https://pubmed.ncbi.nlm.nih.gov/3541539/).
+
+### STEP 2: Conversion to Actual Frequency
+ the Amida I vibrates  typically at $1650 \text{ cm}^{-1}$
 So we convert this to Terahertz using the following formula: 
 
  $f = \nu \cdot c$, where $\nu$ is the wavenumber and $c$ is the speed of light in cm/s ($2.9979 \times 10^{10}$).
