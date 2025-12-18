@@ -1,32 +1,24 @@
 # Welcome to the aminoheartz wiki!
 
 ## The idea
-**_Anything that vibrates makes a sound_**. So, in the case of proteins, every single amino acid (aa) bond is vibrating, but at such a high frequency that humans can not hear it (protein bonds vibrate in the infrared, Terahertz,  spectrum). **AminoHeartz** takes these natural vibrations and shifts them down approximately 40 octaves. This allows us to hear the actual physical resonance of the molecule, maintaining the precise harmonic relationships found in nature."
+**_Anything that vibrates makes a sound_**. So, in the case of proteins, every single amino acid (aa) bond is vibrating, but at such a high frequency that humans can not hear it (protein bonds vibrate in the infrared, Terahertz,  spectrum). **AminoHeartz** takes these natural vibrations and shifts them down approximately 30 octaves. This allows us to hear the actual physical resonance of the molecule, maintaining the precise harmonic relationships found in nature."
 
-## The "Dive in"
-Let's take the human insulin protein sequence as example. The following is the FASTA sequence as downloaded from the Uniprot database:
 
-```
->sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 SV=1
-MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
-LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
-```
+## Gettin' the Frequency
 
-The following table describes the characteristic "_Bonds Profile_" for this particular sequence:
+In Aminoheartz we selected 5 specific vibrational modes because they act as the sonic fingerprint of the protein structure. They are the most dominant and distinct peaks found in [Infrared Spectroscopy](https://en.wikipedia.org/wiki/Infrared_spectroscopy) covering the full functional spectrum of the molecule:
 
-```
-BOND / VIBRATION     | FREQ (Hz)  | NOTE     | INTENSITY
-------------------------------------------------------------
-Amida_I (C=O)        | 330.0      | E 4     | 1.000 ████████████████████
-Amida_II (N-H)       | 311.1      | D# 4    | 1.000 ████████████████████
-C-H Aliphatic        | 587.3      | D 5     | 0.782 ███████████████
-O-H/N-H (Polar)      | 659.2      | E 5     | 0.255 █████
-Disulfide bond       | 123.4      | B 2     | 0.027 
-============================================================
+* Amide I & II: Represent the Protein Backbone (the skeleton common to all life).
 
-```
-### The Frequency
-The key to listen to a protein is to obtain the correct frequency for each bond. This process consists on three steps:
+* Aliphatic C-H: Represents the Hydrophobic Core (the density and 'body' of the protein).
+
+* Polar O-H/N-H: Represents Solvent Interaction (how the protein communicates with water).
+
+* Disulfide (S-S): Represents Covalent Stability (the rare, deep structural anchors).
+
+So assesing the frequency for each of these bonds was crucial for our "protein hearing" goal.
+
+This process consisted on three steps:
 
 1. Experimental Data: Obtain the "Wavenumber" ($cm^{-1}$) from infrared spectroscopy.
 2. Conversion to Actual Frequency: Use the speed of light to convert to Hertz ($Hz$).
@@ -72,6 +64,31 @@ Following this same idea we ended up with the following table:
 | **Aliphatic** | $C-H$ Stretching | $2935 \text{ cm}^{-1}$ | $88.00 \text{ THz}$ | $587.3 \text{ Hz}$ | D5 |
 | **Polar** | $N-H / O-H$ Stretching | $3295 \text{ cm}^{-1}$ | $98.80 \text{ THz}$ | $659.2 \text{ Hz}$ | E5 |
 | **Disulfide Bond**| $S-S$ Stretching | $510 \text{ cm}^{-1}$ | $15.29 \text{ THz}$ | $123.4 \text{ Hz}$ | B2 |
+
+We think that togeteher these five components create a balanced audio mix—spanning from deep bass to high-frequency harmonics—that accurately reflects the molecule's physical reality.
+
+## A real life example
+Let's take the human insulin protein sequence as example. The following is the FASTA sequence as downloaded from the Uniprot database:
+
+```
+>sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 SV=1
+MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+```
+
+The following table describes the characteristic "_Bonds Profile_" for this particular sequence:
+
+```
+BOND / VIBRATION     | FREQ (Hz)  | NOTE     | INTENSITY
+------------------------------------------------------------
+Amida_I (C=O)        | 330.0      | E 4     | 1.000 ████████████████████
+Amida_II (N-H)       | 311.1      | D# 4    | 1.000 ████████████████████
+C-H Aliphatic        | 587.3      | D 5     | 0.782 ███████████████
+O-H/N-H (Polar)      | 659.2      | E 5     | 0.255 █████
+Disulfide bond       | 123.4      | B 2     | 0.027 
+============================================================
+
+```
 ### The Intensity
 
 The last column (INTENSITY) depicts how many specific bonds  are found in this protein.
