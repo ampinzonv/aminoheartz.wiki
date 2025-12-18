@@ -39,15 +39,18 @@ So we convert this to Terahertz using the following formula:
 
 $$1650 \text{ cm}^{-1} \times 2.9979 \times 10^{10} \text{ cm/s} \approx 49,465,000,000,000 \text{ Hz} \quad (\approx 49.5 \text{ THz})$$
 
+So far we have this beautiful idea that _Amida I_ vibrates at a amazing $$\approx 49.5 \text{ THz}$$, nevertheless we know that humans are incapable to hear anything beyond 20KHz, therefore it is necessary to  "transport" that frequency to something we humans
+can hear. It is necessary to shift down that frequency a $$X$$ number of octaves until we reach the human hearing landscape.
+In Aminoheartz we shifted down the _Amida I_ bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bounds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
+The key question here was **_How many times do I have to divide 49.5 THz in halfs so I reach 330 Hertz_**?
+
 Then we have to **shift down this 37.1 octaves** to make this audible, we divide it by $2^n$. 
 I chose a factor of $n \approx 37.19$ to "land" the fundamental frequency on a comfortable musical note (E4, near 330 Hz).
 
 $$49.5 \text{ THz} \div 2^{37.19} \approx \mathbf{330.0 \text{ Hz}}$$
 
-**But why down scaling exactly 37.1 octaves?**
-Understanding this decision is key to understand how Aminoheartz works.
-There are two key points here. First the Amida I is the Heart (Hertz:)) of the protein and we knew that it vibrates at ~49.5 THz. Second, performing this same calculation to the Disulfide bond it was clear that it was going to be the lowest vibration in the scale (~123 Hz). So we needed to set the Amida I bonds in a "comfortable" position in the scale such as the E4 (330Hz), which is in the center of the piano providing room for low and high notes.
-The key question here was _How many times do I have to divide 49.5 ThZ in hals so I reach 330 Hertz_?
+
+
 
 
 ### The Intensity
