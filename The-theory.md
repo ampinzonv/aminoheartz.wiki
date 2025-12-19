@@ -1,6 +1,11 @@
 # Welcome to the aminoheartz wiki!
 
 ## The idea
+**It is possible to actually hear a protein!**
+
+***
+
+
 **_Anything that vibrates makes a sound_**. So, in the case of proteins, every single amino acid (aa) bond is vibrating, but at such a high frequency that humans can not hear it (protein bonds vibrate in the infrared, Terahertz,  spectrum). **AminoHeartz** takes these natural vibrations and shifts them down approximately 30 octaves. This allows us to hear the actual physical resonance of the molecule, maintaining the harmonic relationships found in nature."
 
 
