@@ -176,7 +176,7 @@ Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / P
 1.000 | $20 \log(1.0) + 6$ | +6.00 dB | Core Structure (Lead). The primary "skeleton" of the sound. Always audible.
 0.782 | $20 \log(0.782) + 6$ | +3.86 dB | High Density. Very strong presence. Almost as loud as the core.
 0.345 | $20 \log(0.345) + 6$ | -3.24 dB | Mid-Ground. Clearly audible but sits behind the main structure. Supporting layer.
-0.255 | $20 \log(0.255) + 6$ | -5.87 dB | Background. Textural layer. Provides width without competing for attention.
+0.255 | $20 \log(0.309) + 6$ | -4.20 dB | Background. Textural layer. Provides width without competing for attention.
 0.027 | $20 \log(0.027) + 6$ | -25.37 dB | Subtle Detail / Air. Very faint. Only perceived during silence or as a "shimmer".
 
 
