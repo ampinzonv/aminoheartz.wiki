@@ -30,7 +30,7 @@ This process consisted on three steps:
 This information was captured from literature, mainly from [Barth, A. (2006)](https://pubmed.ncbi.nlm.nih.gov/17692815/) and [Krimm & Bandekar, 1986](https://pubmed.ncbi.nlm.nih.gov/3541539/).
 
 ### STEP 2: Conversion to Actual Frequency
- the Amida I vibrates  typically at $1650 \text{ cm}^{-1}$
+ Accordint to Krimm & Bandekar the Amida I vibrates  typically at $1650 \text{ cm}^{-1}$
 So we convert this to Terahertz using the following formula: 
 
  $f = \nu \cdot c$, where $\nu$ is the wavenumber and $c$ is the speed of light in cm/s ($2.9979 \times 10^{10}$).
