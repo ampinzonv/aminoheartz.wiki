@@ -69,7 +69,7 @@ Following this same idea we ended up with the following table:
 | **Polar** | $N-H / O-H$ Stretching | $3295 \text{ cm}^{-1}$ | $98.80 \text{ THz}$ | $659.2 \text{ Hz}$ | E5 |
 | **Disulfide Bond**| $S-S$ Stretching | $510 \text{ cm}^{-1}$ | $15.29 \text{ THz}$ | $123.4 \text{ Hz}$ | B2 |
 
-We think that togeteher these five components create a balanced audio mix—spanning from deep bass to high-frequency harmonics—that accurately reflects the molecule's physical reality.
+We think that together these five components create a balanced audio mix—spanning from deep bass to high-frequency harmonics—that could reflect the molecule's physical reality.
 
 ## A real life example
 Let's take the human insulin protein sequence as example. The following is the FASTA sequence as downloaded from the Uniprot database:
@@ -93,12 +93,11 @@ Disulfide bond       | 123.4      | B 2     | 0.027
 ============================================================
 
 ```
-### The Intensity
+### The Intensity column
 
 The last column (INTENSITY) depicts how many specific bonds  are found in this protein.
 
-* **Amida I and II**: As expected Amida I and II reach 100% since all aa bond in this way. Son this is gonna be "constant" for any protein. This becomes
-the "base" sound and constitutes the body and somehow the "fundamental" chord's note.
+* **Amida I and II**: As expected Amida I and II reach 100% since all aa bond in this way. So this is gonna be "constant" for any protein. Therefore it becomes the "base" sound and constitutes the body and somehow the "fundamental" chord's note.
 Things are slightly different for other bond types and somehow these would configure the "distinctive" sound for each protein.
 
 * **C-H Aliphatic**: tell us how hydrophobic the protein is. The number in the intensity column indicates how dense the protein is and give us mid range vibrations (around 500Hz, when down scaled).
@@ -106,6 +105,12 @@ Things are slightly different for other bond types and somehow these would confi
 * **O-H/N-H Polar**:tell us how hydrophilic the protein is. These bonds tend to be in a higher range of vibration and therefore in this case as the proportion is only the 25% the sound will be darker.
 
 * **Disulfide bond**: disulfide bridges act as 'staples' to maintain the 3D structure. They only occur between Cysteines. As we see in the table these are rare in the sequence (2.7%) and the frequency is low (123 Hz) so this constitutes the "subwoofer" part of the sequence sound.
+
+In this case, the Intensity column acts as a "Fader" in a console and give us the idea on, proportionally, how much of a
+particular note will be put in the "mix" (chord) for the protein.
+
+## Ok good! but how does it sound?
+
 
 
 ## But this sounds boring!
