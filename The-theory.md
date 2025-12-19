@@ -40,7 +40,7 @@ $$1650 \text{ cm}^{-1} \times 2.9979 \times 10^{10} \text{ cm/s} \approx 49,465,
 So far we have this beautiful idea that "_Amida I_" vibrates at a amazing $$\approx 49.5 \text{ THz}$$, nevertheless we know that humans are incapable to hear anything beyond 20KHz (or below 20Hz), therefore it is necessary to  "transport" that frequency to something we humans
 can hear. It is necessary to shift down that frequency a $$X$$ number of octaves until we reach the human hearing landscape.
 
-In Aminoheartz we shifted down the "_Amida I_" bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bounds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
+In Aminoheartz we shifted down the "_Amida I_" bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bonds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
 
 The key question here was **_How many times do I have to divide 49.5 THz in half so I reach 330 Hertz_**?
 
@@ -122,7 +122,7 @@ But wait!!! it is necessary to get into some details.
 What you just listened is the "raw" frequency of all bonds at the same time, you can think on it as a "Chord" where several
 notes sound at the same time.
 
-**Aminoheartz** has a interesting option (-w, --window) where you can  slide along the aminoacid chain and listen one by one each of the bounds. The following audio is the sound of the same insuline but this time using a sliding window (-w) of "1" so you will
+**Aminoheartz** has a interesting option (-w, --window) where you can  slide along the aminoacid chain and listen one by one each of the bouds. The following audio is the sound of the same insuline but this time using a sliding window (-w) of "1" so you will
 listen one by one every bond in the protein.
 
 :musical_note:[Insuline, bond by bond](https://github.com/ampinzonv/aminoheartz/blob/main/examples/insuline-sw1.mp3)
