@@ -143,6 +143,34 @@ Moreover note that volumes are not randomly assigned but are assigned according 
 
 $$\text{dB} = 20 \times \log_{10}(\text{Intensity}) + 6.0$$
 
+Therefore for the particular case of this insuline sequence:
+
+```
+>sp|P01308|INS_HUMAN Insulin OS=Homo sapiens OX=9606 GN=INS PE=1 SV=1
+MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+```
+
+
+ as obtained from Uniprot, which has the following bonds profile:
+
+```
+=================================================================
+BOND / VIBRATION     | FREQ (Hz) | NOTE   | INTENSITY
+-----------------------------------------------------------------
+Amide_I (C=O)        | 330.0     | E 4    | 1.000 ████████████████████
+Amide_II (N-H)       | 311.1     | D# 4   | 1.000 ████████████████████
+C-H Aliphatic        | 587.3     | D 5    | 0.782 ███████████████
+O-H/N-H (Polar)      | 659.2     | E 5    | 0.309 ██████
+Disulfide Bridge     | 123.4     | B 2    | 0.027 
+Ionic (Charged)      | 1400.0    | F 6    | 0.345 ██████
+=================================================================
+
+```
+
+We obtain the following Fader level intensity for each track:
+
+
 Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / Perception
 -- | -- | -- | --
 1.000 | $20 \log(1.0) + 6$ | +6.00 dB | Core Structure (Lead). The primary "skeleton" of the sound. Always audible.
