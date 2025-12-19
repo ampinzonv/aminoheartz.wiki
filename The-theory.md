@@ -30,17 +30,18 @@ This process consisted on three steps:
 This information was captured from literature, mainly from [Barth, A. (2006)](https://pubmed.ncbi.nlm.nih.gov/17692815/) and [Krimm & Bandekar, 1986](https://pubmed.ncbi.nlm.nih.gov/3541539/).
 
 ### STEP 2: Conversion to Actual Frequency
- Accordint to Krimm & Bandekar the Amida I vibrates  typically at $1650 \text{ cm}^{-1}$
+According to Krimm & Bandekar the "Amida I" vibrates  typically at $1650 \text{ cm}^{-1}$
 So we convert this to Terahertz using the following formula: 
 
  $f = \nu \cdot c$, where $\nu$ is the wavenumber and $c$ is the speed of light in cm/s ($2.9979 \times 10^{10}$).
 
 $$1650 \text{ cm}^{-1} \times 2.9979 \times 10^{10} \text{ cm/s} \approx 49,465,000,000,000 \text{ Hz} \quad (\approx 49.5 \text{ THz})$$
 
-So far we have this beautiful idea that _Amida I_ vibrates at a amazing $$\approx 49.5 \text{ THz}$$, nevertheless we know that humans are incapable to hear anything beyond 20KHz, therefore it is necessary to  "transport" that frequency to something we humans
+So far we have this beautiful idea that "_Amida I_" vibrates at a amazing $$\approx 49.5 \text{ THz}$$, nevertheless we know that humans are incapable to hear anything beyond 20KHz (or below 20Hz), therefore it is necessary to  "transport" that frequency to something we humans
 can hear. It is necessary to shift down that frequency a $$X$$ number of octaves until we reach the human hearing landscape.
 
-In Aminoheartz we shifted down the _Amida I_ bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bounds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
+In Aminoheartz we shifted down the "_Amida I_" bond until it reached exactly 330Hz (which corresponds to a E4), so it could be positioned in the center of the Piano, making room for other bounds with higher and lower frequencies (i.e. Disulfide bond at ~123Hz).
+
 The key question here was **_How many times do I have to divide 49.5 THz in half so I reach 330 Hertz_**?
 
 ### Finding nemo
