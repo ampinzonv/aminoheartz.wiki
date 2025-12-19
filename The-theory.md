@@ -83,14 +83,16 @@ LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
 The following table describes the characteristic "_Bonds Profile_" for this particular sequence:
 
 ```
-BOND / VIBRATION     | FREQ (Hz)  | NOTE     | INTENSITY
-------------------------------------------------------------
-Amida_I (C=O)        | 330.0      | E 4     | 1.000 ████████████████████
-Amida_II (N-H)       | 311.1      | D# 4    | 1.000 ████████████████████
-C-H Aliphatic        | 587.3      | D 5     | 0.782 ███████████████
-O-H/N-H (Polar)      | 659.2      | E 5     | 0.255 █████
-Disulfide bond       | 123.4      | B 2     | 0.027 
-============================================================
+=================================================================
+BOND / VIBRATION     | FREQ (Hz) | NOTE   | INTENSITY
+-----------------------------------------------------------------
+Amide_I (C=O)        | 330.0     | E 4    | 1.000 ████████████████████
+Amide_II (N-H)       | 311.1     | D# 4   | 1.000 ████████████████████
+C-H Aliphatic        | 587.3     | D 5    | 0.782 ███████████████
+O-H/N-H (Polar)      | 659.2     | E 5    | 0.309 ██████
+Disulfide Bridge     | 123.4     | B 2    | 0.027 
+Ionic (Charged)      | 1400.0    | F 6    | 0.345 ██████
+=================================================================
 
 ```
 ### The Intensity column
@@ -110,6 +112,20 @@ In this case, the Intensity column acts as a "Fader" in a console and give us th
 particular note will be put in the "mix" (chord) for the protein.
 
 ## Ok good! but how does it sound?
+
+Ok the quick answer is: like this
+
+[🎵 Escuchar Frecuencia Amida I (MP3)](https://github.com/ampinzonv/aminoheartz/raw/refs/heads/main/examples/insuline.mp3)
+
+
+
+Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / Perception
+-- | -- | -- | --
+1.000 | $20 \log(1.0) + 6$ | +6.00 dB | Core Structure (Lead). The primary "skeleton" of the sound. Always audible.
+0.782 | $20 \log(0.782) + 6$ | +3.86 dB | High Density. Very strong presence. Almost as loud as the core.
+0.345 | $20 \log(0.345) + 6$ | -3.24 dB | Mid-Ground. Clearly audible but sits behind the main structure. Supporting layer.
+0.255 | $20 \log(0.255) + 6$ | -5.87 dB | Background. Textural layer. Provides width without competing for attention.
+0.027 | $20 \log(0.027) + 6$ | -25.37 dB | Subtle Detail / Air. Very faint. Only perceived during silence or as a "shimmer".
 
 
 
