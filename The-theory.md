@@ -113,7 +113,7 @@ particular note will be put in the "mix" (chord) for the protein.
 
 ## Ok good! but how does it sound?
 
-Ok the quick answer is: [like this](https://github.com/ampinzonv/aminoheartz/raw/refs/heads/main/examples/insuline.mp3)
+Ok the quick answer is: :musical_note:[like this](https://github.com/ampinzonv/aminoheartz/raw/refs/heads/main/examples/insuline.mp3)
 
 But wait!!! it is necessary to get into some details.
 What you just listened is the "raw" frequency of all bonds at the same time, you can think on it as a "Chord" where several
@@ -122,15 +122,9 @@ notes sound at the same time.
 **Aminoheartz** has a interesting option (-w, --window) where you can  slide along the aminoacid chain and listen one by one each of the bounds. The following audio is the sound of the same insuline but this time using a sliding window (-w) of "1" so you will
 listen one by one every bond in the protein.
 
-[Insuline, bond by bond](https://github.com/ampinzonv/aminoheartz/blob/main/examples/insuline-sw1.mp3)
+:musical_note:[Insuline, bond by bond](https://github.com/ampinzonv/aminoheartz/blob/main/examples/insuline-sw1.mp3)
 
-Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / Perception
--- | -- | -- | --
-1.000 | $20 \log(1.0) + 6$ | +6.00 dB | Core Structure (Lead). The primary "skeleton" of the sound. Always audible.
-0.782 | $20 \log(0.782) + 6$ | +3.86 dB | High Density. Very strong presence. Almost as loud as the core.
-0.345 | $20 \log(0.345) + 6$ | -3.24 dB | Mid-Ground. Clearly audible but sits behind the main structure. Supporting layer.
-0.255 | $20 \log(0.255) + 6$ | -5.87 dB | Background. Textural layer. Provides width without competing for attention.
-0.027 | $20 \log(0.027) + 6$ | -25.37 dB | Subtle Detail / Air. Very faint. Only perceived during silence or as a "shimmer".
+
 
 
 
@@ -142,5 +136,19 @@ so you can use your favorite DAW and assign whatever instrument you want to each
 
 
 ![alt](https://github.com/ampinzonv/aminoheartz/blob/main/img/logic.png)
+
+Note that I have assigned different instruments to each bond type according to its frequency. I mean lower frequencies are assigned to instruments that better reflect that particular tone (like double bass for Disulfide Bridges).
+
+Moreover note that volumes are not randomly assigned but are assigned according to their "intensity". For this I used +6Db for 1.0 intensity (because my DAW: "Logic" has this upper limit in the faders) and then assigned the volumes proportionally using this formula (I used a factor of 20 because we are dealing with amplitude/voltage, not power):
+
+$$\text{dB} = 20 \times \log_{10}(\text{Intensity}) + 6.0$$
+
+Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / Perception
+-- | -- | -- | --
+1.000 | $20 \log(1.0) + 6$ | +6.00 dB | Core Structure (Lead). The primary "skeleton" of the sound. Always audible.
+0.782 | $20 \log(0.782) + 6$ | +3.86 dB | High Density. Very strong presence. Almost as loud as the core.
+0.345 | $20 \log(0.345) + 6$ | -3.24 dB | Mid-Ground. Clearly audible but sits behind the main structure. Supporting layer.
+0.255 | $20 \log(0.255) + 6$ | -5.87 dB | Background. Textural layer. Provides width without competing for attention.
+0.027 | $20 \log(0.027) + 6$ | -25.37 dB | Subtle Detail / Air. Very faint. Only perceived during silence or as a "shimmer".
 
 
