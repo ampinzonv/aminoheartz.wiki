@@ -1,12 +1,12 @@
 # Welcome to the aminoheartz wiki!
 
 ## The idea
-**_Anything that vibrates makes a sound_**. So, in the case of proteins, every single amino acid (aa) bond is vibrating, but at such a high frequency that humans can not hear it (protein bonds vibrate in the infrared, Terahertz,  spectrum). **AminoHeartz** takes these natural vibrations and shifts them down approximately 30 octaves. This allows us to hear the actual physical resonance of the molecule, maintaining the precise harmonic relationships found in nature."
+**_Anything that vibrates makes a sound_**. So, in the case of proteins, every single amino acid (aa) bond is vibrating, but at such a high frequency that humans can not hear it (protein bonds vibrate in the infrared, Terahertz,  spectrum). **AminoHeartz** takes these natural vibrations and shifts them down approximately 30 octaves. This allows us to hear the actual physical resonance of the molecule, maintaining the harmonic relationships found in nature."
 
 
 ## Gettin' the Frequency
 
-In Aminoheartz we selected 5 specific vibrational modes because they act as the sonic fingerprint of the protein structure. They are the most dominant and distinct peaks found in [Infrared Spectroscopy](https://en.wikipedia.org/wiki/Infrared_spectroscopy) covering the full functional spectrum of the molecule:
+In Aminoheartz we selected 6 specific vibrational modes because they act as the sonic fingerprint of the protein structure. They are the most dominant and distinct peaks found in [Infrared Spectroscopy](https://en.wikipedia.org/wiki/Infrared_spectroscopy) covering the full functional spectrum of the molecule:
 
 * Amide I & II: Represent the Protein Backbone (the skeleton common to all life).
 
@@ -15,6 +15,8 @@ In Aminoheartz we selected 5 specific vibrational modes because they act as the 
 * Polar O-H/N-H: Represents Solvent Interaction (how the protein communicates with water).
 
 * Disulfide (S-S): Represents Covalent Stability (the rare, deep structural anchors).
+
+* Ionic (Charged): Represents Electrostatic Tension (the electrical potential and salt bridges formed by charged residues).
 
 So assesing the frequency for each of these bonds was crucial for our "protein hearing" goal.
 
