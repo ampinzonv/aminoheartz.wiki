@@ -1,7 +1,7 @@
 # Welcome to the aminoheartz wiki!
 
 ## The idea
-**It is possible to actually hear a protein!**
+**It is possible to actually hear the sound of a protein!**
 
 ***
 
