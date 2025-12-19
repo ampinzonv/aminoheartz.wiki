@@ -135,37 +135,12 @@ Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / P
 
 
 ## But this sounds boring!
-Nevertheless in average at the primary sequence level most bond types are pretty much the same for any protein.
-For instance this is the "Bonds profile" for the Human Amyloid-beta precursor:
+Don't blame me please!!! blame nature, god I don't know. 
 
-```
->sp|P05067|A4_HUMAN Amyloid-beta precursor protein OS=Homo sapiens OX=9606 GN=APP PE=1 SV=3
-MLPGLALLLLAAWTARALEVPTDGNAGLLAEPQIAMFCGRLNMHMNVQNGKWDSDPSGTK
-TCIDTKEGILQYCQEVYPELQITNVVEANQPVTIQNWCKRGRKQCKTHPHFVIPYRCLVG
-EFVSDALLVPDKCKFLHQERMDVCETHLHWHTVAKETCSEKSTNLHDYGMLLPCGIDKFR
-GVEFVCCPLAEESDNVDSADAEEDDSDVWWGGADTDYADGSEDKVVEVAEEEEVAEVEEE
-EADDDEDDEDGDEVEEEAEEPYEEATERTTSIATTTTTTTESVEEVVREVCSEQAETGPC
-RAMISRWYFDVTEGKCAPFFYGGCGGNRNNFDTEEYCMAVCGSAMSQSLLKTTQEPLARD
-PVKLPTTAASTPDAVDKYLETPGDENEHAHFQKAKERLEAKHRERMSQVMREWEEAERQA
-KNLPKADKKAVIQHFQEKVESLEQEAANERQQLVETHMARVEAMLNDRRRLALENYITAL
-QAVPPRPRHVFNMLKKYVRAEQKDRQHTLKHFEHVRMVDPKKAAQIRSQVMTHLRVIYER
-MNQSLSLLYNVPAVAEEIQDEVDELLQKEQNYSDDVLANMISEPRISYGNDALMPSLTET
-KTTVELLPVNGEFSLDDLQPWHSFGADSVPANTENEVEPVDARPAADRGLTTRPGSGLTN
-IKTEEISEVKMDAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIATVIVITL
-VMLKKKQYTSIHHGVVEVDAAVTPEERHLSKMQQNGYENPTYKFFEQMQN
-```
+Nevertheless Aminoheartz has a interesting option to output a MIDI file
+so you can use your favorite DAW and assign whatever instrument you want to each bond type, like this:
 
-```
-BOND / VIBRATION     | FREQ (Hz)  | NOTE     | INTENSITY
-------------------------------------------------------------
-Amida_I (C=O)        | 330.0      | Mi 4     | 1.000 ████████████████████
-Amida_II (N-H)       | 311.1      | Re# 4    | 1.000 ████████████████████
-C-H Aliphatic        | 587.3      | Re 5     | 0.657 █████████████
-O-H/N-H (Polar)      | 659.2      | Mi 5     | 0.247 ████
-Disulfide bond       | 123.4      | Si 2     | 0.012 
-============================================================  
-```
 
-So at this level of detail, any protein would sound pretty much the same.
+![alt](https://github.com/ampinzonv/aminoheartz/blob/main/img/logic.png)
 
 
