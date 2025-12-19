@@ -113,11 +113,16 @@ particular note will be put in the "mix" (chord) for the protein.
 
 ## Ok good! but how does it sound?
 
-Ok the quick answer is: like this
+Ok the quick answer is: [like this](https://github.com/ampinzonv/aminoheartz/raw/refs/heads/main/examples/insuline.mp3)
 
-[🎵 Escuchar Frecuencia Amida I (MP3)](https://github.com/ampinzonv/aminoheartz/raw/refs/heads/main/examples/insuline.mp3)
+But wait!!! it is necessary to get into some details.
+What you just listened is the "raw" frequency of all bonds at the same time, you can think on it as a "Chord" where several
+notes sound at the same time.
 
+**Aminoheartz** has a interesting option (-w, --window) where you can  slide along the aminoacid chain and listen one by one each of the bounds. The following audio is the sound of the same insuline but this time using a sliding window (-w) of "1" so you will
+listen one by one every bond in the protein.
 
+[Insuline, bond by bond](https://github.com/ampinzonv/aminoheartz/blob/main/examples/insuline-sw1.mp3)
 
 Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / Perception
 -- | -- | -- | --
