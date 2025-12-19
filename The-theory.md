@@ -180,3 +180,10 @@ Script Intensity | Calculation (Logarithmic) | Fader Level (dB) | Sonic Role / P
 0.027 | $20 \log(0.027) + 6$ | -25.37 dB | Subtle Detail / Air. Very faint. Only perceived during silence or as a "shimmer".
 
 
+And this is how it sounds assign in the instruments to each track:
+
+:musical_note:
+[Insuline, bond by bond with instruments](https://github.com/ampinzonv/aminoheartz/raw/refs/heads/main/examples/insuline-logic.mp3)
+
+
+Hope it helps! :)
